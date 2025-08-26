@@ -1,0 +1,4 @@
+res://game/scenes/test/test_scene_tilemap.tscn
+res://game/Tilesets/game_tile_set.tres
+res://game/scenes/characters/player/player.tscn
+res://game/scenes/test/test_scene_player.tscn

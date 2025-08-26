@@ -1,0 +1,52 @@
+ea4bc82a6ad023ab7ee23ee620429895
+::res://::1755613654
+icon.svg::CompressedTexture2D/CompressedTexture2D::8244691095377737606::1755332750::1755332771::1::::<><><>0<>0<>633817a32fec944fbcf99da3365a11d9<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+::res://game/::1755465107
+::res://game/assets/::1755334052
+::res://game/assets/characters/::1755335128
+basic _character_spritesheet.png::CompressedTexture2D/CompressedTexture2D::9132606904665028832::1755333811::1755335128::1::::<><><>0<>0<>e9032e2ec2b630b2e9927a95b6a3603a<>res://.godot/imported/basic _character_spritesheet.png-57c90a3058b89b78a28a4278e3fca5c8.ctex::
+character_sprites.png::CompressedTexture2D/CompressedTexture2D::1757576778693967960::1755333811::1755335128::1::::<><><>0<>0<>d045c40494738538faf8e4cbc76bd68b<>res://.godot/imported/character_sprites.png-476af94f10c701c3343bf9edff02bba4.ctex::
+Egg_And_Nest.png::CompressedTexture2D/CompressedTexture2D::234136111232278128::1755333811::1755335128::1::::<><><>0<>0<>251c0a2cd85d65bf23b413974f05c0eb<>res://.godot/imported/Egg_And_Nest.png-7ab55f03f93dbc84a49d8b9ef6aed3d0.ctex::
+Free Chicken Sprites.png::CompressedTexture2D/CompressedTexture2D::4236206312998469400::1755333811::1755335128::1::::<><><>0<>0<>64d4fc7f622363d0e6ae008d516924c7<>res://.godot/imported/Free Chicken Sprites.png-cb64951a4f660bd6c05cc2e75dfe9d35.ctex::
+Free Cow Sprites.png::CompressedTexture2D/CompressedTexture2D::6762863875079819322::1755333811::1755335128::1::::<><><>0<>0<>4939517069959ec267762e28c64ea5d9<>res://.godot/imported/Free Cow Sprites.png-d77eed45023dea45f656179d9d4d7025.ctex::
+tools.png::CompressedTexture2D/CompressedTexture2D::5148319102495900883::1755333811::1755335128::1::::<><><>0<>0<>8538a0baba69f330b2e58a7e8b080168<>res://.godot/imported/tools.png-843522b1a3f36e17e519198224f519ad.ctex::
+::res://game/assets/objects/::1755335128
+basic_furniture.png::CompressedTexture2D/CompressedTexture2D::3601943534835935906::1755333811::1755335128::1::::<><><>0<>0<>5d8369291d0dbbebd48e6d4c981c5d68<>res://.godot/imported/basic_furniture.png-1f5548f1b22164a34078c2d16df91a9c.ctex::
+basic_grass_biom_things.png::CompressedTexture2D/CompressedTexture2D::3670762913544193186::1755333811::1755335128::1::::<><><>0<>0<>77740653d1f694f108a698905a1ab299<>res://.godot/imported/basic_grass_biom_things.png-7da202725c5043deaf44b07eb8be0d27.ctex::
+basic_plants.png::CompressedTexture2D/CompressedTexture2D::4261565678041817474::1755333811::1755335128::1::::<><><>0<>0<>ee7554c837fe12f77775b242a1902180<>res://.godot/imported/basic_plants.png-8b05ce69e9ef56e043b52fd23d10d870.ctex::
+basic_tools_and_materials.png::CompressedTexture2D/CompressedTexture2D::2747953321314001273::1755333811::1755335128::1::::<><><>0<>0<>22f4a1c7ffcbb25e91d9bcfa622f7881<>res://.godot/imported/basic_tools_and_materials.png-dcf0ed82dbb80880c3e61b29c2612507.ctex::
+chest.png::CompressedTexture2D/CompressedTexture2D::1461539545803587334::1755333812::1755335128::1::::<><><>0<>0<>3830adaa241e387f4d8ae978bfc1efe0<>res://.godot/imported/chest.png-9daabd8c2a9fe2f88330e85fbe0a7d4b.ctex::
+chicken_house.png::CompressedTexture2D/CompressedTexture2D::4647443087735883102::1755333812::1755335128::1::::<><><>0<>0<>9fc27da9df6549d497d5c70b9cbcbaf7<>res://.godot/imported/chicken_house.png-d2735015f8b243085e0213ae7bde51b6.ctex::
+egg_item.png::CompressedTexture2D/CompressedTexture2D::6366633879486662614::1755333812::1755335128::1::::<><><>0<>0<>d8246ff6b07a231d0cc625917b70786d<>res://.godot/imported/egg_item.png-e2dd32becb42ee736b7fcff49de89df1.ctex::
+paths.png::CompressedTexture2D/CompressedTexture2D::6553381821992951596::1755333812::1755335128::1::::<><><>0<>0<>c33c9861e21ba81bc0f20e8e4f04aba2<>res://.godot/imported/paths.png-0d1c5cef8bc8c8a2a79b62122897c89d.ctex::
+simple_milk_and_grass_item.png::CompressedTexture2D/CompressedTexture2D::6011416888041532153::1755333812::1755335128::1::::<><><>0<>0<>7601a7f092ac4bdfe75fa561f43cd82f<>res://.godot/imported/simple_milk_and_grass_item.png-71bb38511b17a7f859430cd349eb5f6c.ctex::
+wood_bridge.png::CompressedTexture2D/CompressedTexture2D::4253816599828414068::1755333812::1755335128::1::::<><><>0<>0<>c37f3288abc61de3245d76b0e25cf8d2<>res://.godot/imported/wood_bridge.png-8a10985fa2070e002022507dbb672258.ctex::
+::res://game/assets/tilesets/::1755335128
+doors.png::CompressedTexture2D/CompressedTexture2D::2871913548323716622::1755333812::1755335128::1::::<><><>0<>0<>205678652246dbec7dcb36c18a51970d<>res://.godot/imported/doors.png-fb83eab748114625349b2afecd57ba3a.ctex::
+fences.png::CompressedTexture2D/CompressedTexture2D::4372411778937376175::1755333812::1755335128::1::::<><><>0<>0<>9de7f3df06cbec42a2e69dc1dd1bfad7<>res://.godot/imported/fences.png-208e4708c1c0cd0ef9b4bcbb973fce5a.ctex::
+grass.png::CompressedTexture2D/CompressedTexture2D::4864680267954723682::1755333812::1755335128::1::::<><><>0<>0<>dea18d7fdbf3287ef008e8f4b1d6a7c0<>res://.godot/imported/grass.png-8c5e6085204db2dc4edd766bf7abe613.ctex::
+hills.png::CompressedTexture2D/CompressedTexture2D::7045086527066736080::1755333812::1755335128::1::::<><><>0<>0<>7f09f10c1b40704eb947e8462c241ca4<>res://.godot/imported/hills.png-144e797f63d8f2880aa6727f5ccb9d52.ctex::
+Tilled_Dirt.png::CompressedTexture2D/CompressedTexture2D::5260289824068040549::1755333812::1755335128::1::::<><><>0<>0<>56dd26b90e61b32dc30d6fd107b3c106<>res://.godot/imported/Tilled_Dirt.png-f7b86ece065ea996fa3740fdae48954e.ctex::
+Tilled_Dirt_v2.png::CompressedTexture2D/CompressedTexture2D::905865071583003693::1755333812::1755335128::1::::<><><>0<>0<>0fb365dc7e7c99619dbd6e699b315c44<>res://.godot/imported/Tilled_Dirt_v2.png-c16271e3591d8ba4aa749a51c0af2f4e.ctex::
+tilled_dirt_wide.png::CompressedTexture2D/CompressedTexture2D::481816121793240036::1755333812::1755335128::1::::<><><>0<>0<>2a1a688ff65bf9c98b03e6ecfb9230a5<>res://.godot/imported/tilled_dirt_wide.png-34190e2b695dfa56091abb29d15e6a8b.ctex::
+Tilled_Dirt_Wide_v2.png::CompressedTexture2D/CompressedTexture2D::3290354597634119301::1755333812::1755335128::1::::<><><>0<>0<>4cc7547f6f652a4c0fec2f636d8fb450<>res://.godot/imported/Tilled_Dirt_Wide_v2.png-5833da81686d0a3a238743513ae9e3ce.ctex::
+water.png::CompressedTexture2D/CompressedTexture2D::2158980457617680000::1755333812::1755335128::1::::<><><>0<>0<>143d3c7c2ab74ed52baee7bf23a8455b<>res://.godot/imported/water.png-14b1ded951329aba0fbb713eeae88635.ctex::
+wooden_house_roof.png::CompressedTexture2D/CompressedTexture2D::3847335153913431777::1755333812::1755335128::1::::<><><>0<>0<>ebd2cdaf08d21804f6f423ee05686382<>res://.godot/imported/wooden_house_roof.png-a8fe1f255312d2b68571a9c9d3f676c1.ctex::
+wooden_house_walls.png::CompressedTexture2D/CompressedTexture2D::6145487540411518642::1755333812::1755335128::1::::<><><>0<>0<>431be34c6c6a823d2821198ba6ffc6ec<>res://.godot/imported/wooden_house_walls.png-2b926cc875db667fb315b79c8d7517c4.ctex::
+::res://game/scenes/::1755344071
+::res://game/scenes/characters/::1755344090
+::res://game/scenes/characters/player/::1755588713
+idle_state.gd::GDScript/GDScript::6347978556822937705::1755514521::0::1::::<>NodeState<><>0<>0<><>::
+player.tscn::PackedScene::2678900272054150678::1755588713::0::1::::<><><>0<>0<><>::uid://d3d5x338gdano::::res://game/assets/characters/basic _character_spritesheet.png<>uid://0bnbd4uilq85::::res://game/assets/characters/character_sprites.png<>uid://cwpajq70atftx::::res://game/scenes/characters/player/idle_state.gd<>uid://5wovthtni1pb::::res://game/scripts/state_machine/node_state_machine.gd<>uid://bis2mokpno0ok::::res://game/scenes/characters/player/walk_state.gd
+walk_state.gd::GDScript/GDScript::2986751772176418922::1755514191::0::1::::<>NodeState<><>0<>0<><>::
+::res://game/scenes/test/::1755588713
+test_scene_default.tscn::PackedScene/PackedScene::4627272686516745393::1755343875::0::1::::<><><>0<>0<><>::uid://2olna5fpmrpa::::res://game/Tilesets/game_tile_set.tres
+test_scene_player.tscn::PackedScene::6023897736640495523::1755588713::0::1::::<><><>0<>0<><>::uid://2olna5fpmrpa::::res://game/Tilesets/game_tile_set.tres<>uid://befxdjcwr6b7k::::res://game/scenes/characters/player/player.tscn
+test_scene_tilemap.tscn::PackedScene::6274694155662490699::1755588713::0::1::::<><><>0<>0<><>::uid://2olna5fpmrpa::::res://game/Tilesets/game_tile_set.tres
+::res://game/scripts/::1755509027
+game_input_events.gd::GDScript/GDScript::5780164480544905994::1755509027::0::1::::GameInputEvents<>RefCounted<><>0<>0<><>::
+::res://game/scripts/state_machine/::1755505098
+node_state.gd::GDScript/GDScript::8841054873566846608::1755484291::0::1::::NodeState<>Node<><>0<>0<><>::
+node_state_machine.gd::GDScript/GDScript::2151970168939293975::1755484375::0::1::::NodeStateMachine<>Node<><>0<>0<><>::
+::res://game/Tilesets/::1755588713
+game_tile_set.tres::TileSet::1924691215616752434::1755588713::0::1::::<><><>0<>0<><>::uid://503dffylc7d1::::res://game/assets/tilesets/water.png<>uid://cbkqtqx8npafq::::res://game/assets/tilesets/grass.png<>uid://g4no87igwpeq::::res://game/assets/tilesets/tilled_dirt_wide.png<>uid://bske6t1y8rhwc::::res://game/assets/objects/basic_grass_biom_things.png
